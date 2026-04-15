@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+   <head>
+   <title> my fast page </title> 
+   </heat>
+<body>
+    <h1>hello<>
+</html>
+
+hyperlink- it is digital refarance to the data where user can
+follw by clicking or tabing 
+
+this is text formet
+
+day 2
+
+inline contanar
+group together
+block level condition - div
+
+inline contanar - spam the group the enementes for styling burpose
+
+from
+
+
+
+git----> version control
+
+git----> for local
+
+github---->for internet{ coman data center for store}
+
