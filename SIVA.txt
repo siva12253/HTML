@@ -30,3 +30,34 @@ git----> for local
 
 github---->for internet{ coman data center for store}
 
+
+
+
+
+
+css class start...>cascading styling sheet
+
+inline , internal , external
+
+css box model ; margin, border, padding , contant
+
+css selector ; element , class, id , universal
+
+color - color name , reg values, hexa decimal, hhsl valuues, shadow
+
+float ---- allow orther
+
+over flow
+
+display property
+
+disply = property specfic if /how  an melment display
+
+block leavl -start on anew line, take up ull with avalible (h1, div ,p,from, header, footer)
+
+inline - - do u not start line
+
+with and height
+
+
+

@@ -1,0 +1,80 @@
+/* .p1{
+
+    color:brown;
+    background-color: aquamarine;
+}
+
+#p2{
+    color: aqua;
+    background-color: blueviolet;
+}
+
+.sagrr{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 30px;
+    font-weight:bold;
+    font-style: italic;
+}
+
+#p1 
+h1{
+text-align: right;
+color: bisque;
+
+} */
+/* 
+ .title {
+  font-size: 100px;
+  font-weight: bold;
+  background: linear-gradient(to right, red, blue);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  
+  text-shadow: 2px 2px 5px black;
+} */
+ /* .title {
+    font-size: 100px;
+    font-weight: bold;
+   background: linear-gradient(to right , green,orange);
+   -webkit-background-clip: text;
+   -webkit-text-fill-color: transparent;
+
+   text-shadow: 2px 2px 5px green black;
+
+   .btn-box {
+  text-align: right;  
+}*/
+ 
+/* .one{
+    color: orange;
+}
+#blue{
+    color: green;
+}
+p{
+    color: blue;
+} */
+
+/* div{
+    background-color:  red;
+    width: 100px;
+    height: 100px;
+    display:inline;
+} */
+#span{ 
+    background-color: aqua;
+    width: 100px;
+    height: 100px;
+}
+
+.box {
+    border: 2px solid;
+    height: auto;
+    width: auto;
+    background-color: blue;
+    color: rgb(255, 0, 0);
+    padding: 20px;
+    border: 2px solid black;
+}
+
+
